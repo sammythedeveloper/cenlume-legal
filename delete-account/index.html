@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to request deletion of your Cenlume account and associated data.">
+  <meta name="theme-color" content="#6d4aff">
+  <title>Delete Your Account — Cenlume</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">C</span><span>Cenlume</span></a>
+    <nav aria-label="Main navigation">
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/delete-account/" aria-current="page">Delete account</a>
+    </nav>
+  </header>
+
+  <main class="document">
+    <p class="eyebrow">ACCOUNT &amp; DATA</p>
+    <h1>Delete your Cenlume account</h1>
+    <p class="lead">You can delete your Cenlume account from inside the app or request deletion by email. You do not need to sign in to this website to submit an email request.</p>
+
+    <section class="card">
+      <h2>Option 1: Delete from the app</h2>
+      <p>Open Cenlume, go to your profile or account settings, and use the account deletion option. Follow the confirmation steps in the app. The app sends an authenticated deletion request. When the process succeeds, your Clerk account and associated expense, shared-expense, and reminder records in Cenlume's DynamoDB tables are deleted.</p>
+    </section>
+
+    <section class="card">
+      <h2>Option 2: Request deletion by email</h2>
+      <p>Email <a href="mailto:cenlume.support@gmail.com?subject=Cenlume%20account%20deletion%20request&body=I%20am%20requesting%20deletion%20of%20my%20Cenlume%20account.%0A%0AAccount%20email%20address%3A%20">cenlume.support@gmail.com</a> with the subject “Cenlume account deletion request”. Include the email address associated with your Cenlume account.</p>
+      <p>We may ask you to verify that you control the account before processing the request. We aim to complete verified email requests within <strong>7 days</strong>.</p>
+      <a class="button" href="mailto:cenlume.support@gmail.com?subject=Cenlume%20account%20deletion%20request&body=I%20am%20requesting%20deletion%20of%20my%20Cenlume%20account.%0A%0AAccount%20email%20address%3A%20">Email a deletion request</a>
+    </section>
+
+    <section class="card">
+      <h2>What is deleted?</h2>
+      <ul>
+        <li>Your Cenlume authentication account managed by Clerk.</li>
+        <li>Your expense records stored in Cenlume's DynamoDB database.</li>
+        <li>Your shared-expense records stored in Cenlume's DynamoDB database.</li>
+        <li>Your reminder records stored in Cenlume's DynamoDB database.</li>
+      </ul>
+      <p>Deletion applies to the active account and application data stores listed above. Technical logs, temporary copies, or backups, if any, may be subject to separate system retention cycles.</p>
+    </section>
+
+    <section class="card">
+      <h2>Information on your device</h2>
+      <p>Notifications that were already scheduled locally on your device may not be removed by the server-side account deletion process. Check your device's notification settings or remove the app if you want to clear app-related local data from your device.</p>
+    </section>
+
+    <p class="muted">For more information, read the <a href="/privacy/">Privacy Policy</a> or contact <a href="mailto:cenlume.support@gmail.com">cenlume.support@gmail.com</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Cenlume · Developed by Samson D.</span>
+    <span><a href="/">Home</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span>
+  </footer>
+</body>
+</html>
