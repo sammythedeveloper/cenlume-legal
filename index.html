@@ -483,6 +483,7 @@
       };
       window.addEventListener("scroll", schedule, { passive: true });
       window.addEventListener("resize", schedule);
+      setStep(0); // load the first story screenshot on every screen size
       frame();
 
       if (!reduce) {
