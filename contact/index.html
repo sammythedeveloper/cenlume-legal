@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10110f" />
+
+    <title>Contact Cenlume</title>
+    <meta
+      name="description"
+      content="Have a question, feedback, or need help with Cenlume? Get in touch with our support team."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="/assets/site.js"></script>
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="any" />
+
+    <style>
+      .contact-hero {
+        padding: 10rem 0 4rem;
+        text-align: center;
+      }
+
+      .contact-hero .body-lg {
+        max-width: 580px;
+        margin: 1.2rem auto 0;
+      }
+
+      .contact-section {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 4rem;
+        align-items: start;
+        padding: 2rem 0 7rem;
+      }
+
+      .contact-info {
+        padding-top: 1rem;
+      }
+
+      .contact-info h2 {
+        font-size: 2rem;
+        font-weight: 500;
+        letter-spacing: -0.05em;
+        line-height: 1.15;
+      }
+
+      .contact-info > p {
+        margin-top: 1rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.8;
+      }
+
+      .contact-details {
+        display: grid;
+        gap: 1.5rem;
+        margin-top: 2.5rem;
+      }
+
+      .contact-detail {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .contact-detail-icon {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface);
+      }
+
+      .contact-detail-icon svg {
+        width: 18px;
+        height: 18px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .contact-detail h3 {
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .contact-detail p,
+      .contact-detail a {
+        display: inline-block;
+        margin-top: 0.3rem;
+        color: var(--muted);
+        font-size: 0.85rem;
+        line-height: 1.6;
+        text-decoration: none;
+      }
+
+      .contact-detail a:hover {
+        color: var(--text);
+      }
+
+      .contact-form-card {
+        padding: 2.2rem;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: var(--surface);
+        box-shadow: 0 24px 70px -45px var(--shadow);
+      }
+
+      .contact-form-heading {
+        margin-bottom: 2rem;
+      }
+
+      .contact-form-heading h2 {
+        font-size: 1.5rem;
+        font-weight: 500;
+        letter-spacing: -0.04em;
+      }
+
+      .contact-form-heading p {
+        margin-top: 0.5rem;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .contact-form {
+        display: grid;
+        gap: 1.3rem;
+      }
+
+      .contact-field {
+        display: grid;
+        gap: 0.55rem;
+      }
+
+      .contact-field label {
+        font-size: 0.82rem;
+        font-weight: 500;
+        color: var(--text);
+      }
+
+      .contact-field input,
+      .contact-field select,
+      .contact-field textarea {
+        width: 100%;
+        min-width: 0;
+        padding: 0.95rem 1rem;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--bg);
+        color: var(--text);
+        font: inherit;
+        font-size: 0.9rem;
+        outline: none;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .contact-field input,
+      .contact-field select {
+        min-height: 49px;
+      }
+
+      .contact-field textarea {
+        min-height: 155px;
+        resize: vertical;
+        line-height: 1.7;
+      }
+
+      .contact-field input::placeholder,
+      .contact-field textarea::placeholder {
+        color: var(--muted);
+        opacity: 0.7;
+      }
+
+      .contact-field input:focus,
+      .contact-field select:focus,
+      .contact-field textarea:focus {
+        border-color: var(--text);
+        box-shadow: 0 0 0 3px rgba(128, 128, 128, 0.12);
+      }
+
+      .contact-submit {
+        width: 100%;
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.7rem;
+        margin-top: 0.3rem;
+        padding: 0.9rem 1.3rem;
+        border: 0;
+        border-radius: 999px;
+        background: var(--button);
+        color: var(--on-button, var(--bg));
+        font: inherit;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+
+      .contact-submit:hover {
+        opacity: 0.85;
+        transform: translateY(-2px);
+      }
+
+      .contact-submit:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      .contact-submit svg {
+        width: 17px;
+        height: 17px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .contact-form-note {
+        color: var(--muted);
+        font-size: 0.75rem;
+        line-height: 1.6;
+        text-align: center;
+      }
+
+      .contact-form-note[data-state="success"] {
+        color: var(--green);
+      }
+
+      .contact-form-note[data-state="error"] {
+        color: var(--red);
+      }
+
+      @media (max-width: 800px) {
+        .contact-section {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+
+        .contact-info {
+          max-width: 600px;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .contact-hero {
+          padding-top: 8rem;
+        }
+
+        .contact-form-card {
+          padding: 1.4rem;
+          border-radius: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="Cenlume home">
+        <img
+          class="mark-img"
+          src="/assets/logo.png"
+          alt=""
+          width="30"
+          height="30"
+        />
+        <span>Cenlume</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="/features/">Features</a>
+        <a href="/shared-expenses/">Shared costs</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/delete-account/">Delete account</a>
+      </div>
+
+      <div class="nav-right">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+          <!-- Keep the same theme button icon markup used on your homepage -->
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"
+            />
+          </svg>
+        </button>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <main id="top">
+      <section class="contact-hero wrap">
+        <p class="kicker reveal">Get in touch</p>
+
+        <h1 class="display reveal" style="--d: 0.1s">
+          We'd love to <em class="serif-em">hear from you.</em>
+        </h1>
+
+        <p class="body-lg reveal" style="--d: 0.2s">
+          Have a question, feedback, or something you'd like to share? Send us a
+          message and we'll be happy to hear from you.
+        </p>
+      </section>
+
+      <section class="contact-section wrap">
+        <div class="contact-info reveal">
+          <p class="kicker">Contact Cenlume</p>
+
+          <h2>
+            Let's start a
+            <em class="serif-em">conversation.</em>
+          </h2>
+
+          <p>
+            Whether you need help using Cenlume, have a suggestion, or simply
+            want to get in touch, we're here to listen.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </div>
+
+              <div>
+                <h3>Email us</h3>
+                <a href="mailto:cenlume.support@gmail.com">
+                  cenlume.support@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </div>
+
+              <div>
+                <h3>Response time</h3>
+                <p>We'll get back to you as soon as we can.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal" style="--d: 0.15s">
+          <div class="contact-form-heading">
+            <h2>Send us a message</h2>
+            <p>Fill out the form below to get in touch.</p>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="contact-field">
+              <label for="contactName">Your name</label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="contact-field">
+              <label for="contactEmail">Email address</label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="contact-field">
+              <label for="contactSubject">What can we help with?</label>
+              <select id="contactSubject" name="subject" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option value="General question">General question</option>
+                <option value="Technical support">Technical support</option>
+                <option value="Feedback or suggestion">
+                  Feedback or suggestion
+                </option>
+                <option value="Account assistance">Account assistance</option>
+                <option value="Business inquiry">Business inquiry</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="contact-field">
+              <label for="contactMessage">Your message</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                placeholder="Tell us how we can help..."
+                required
+              ></textarea>
+            </div>
+
+            <div style="position: absolute; left: -9999px" aria-hidden="true">
+              <label for="contactWebsite">Leave this field empty</label>
+              <input
+                type="text"
+                id="contactWebsite"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+
+            <button type="submit" class="contact-submit">
+              Send message
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <p
+              class="contact-form-note"
+              id="contactFormStatus"
+              role="status"
+              aria-live="polite"
+            >
+              Your message will be sent securely to the Cenlume support team.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main wrap">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img
+              class="mark-img"
+              src="/assets/logo.png"
+              alt=""
+              width="30"
+              height="30"
+            />
+            <span>Cenlume</span>
+          </a>
+          <p>Personal organization, made simpler.</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="/features/">Features</a>
+          <a href="/shared-expenses/">Shared costs</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Legal</h3>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/delete-account/">Delete account</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom wrap">
+        <span>© 2026 Cenlume. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script>
+      /* Contact page reveal animations */
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+      const revealElements = document.querySelectorAll(".reveal");
+
+      if (reduceMotion) {
+        revealElements.forEach((element) => element.classList.add("in"));
+      } else {
+        const revealObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+
+        revealElements.forEach((element) => revealObserver.observe(element));
+      }
+
+      /* Contact form submission */
+      const contactForm = document.getElementById("contactForm");
+
+      if (contactForm) {
+        const status = document.getElementById("contactFormStatus");
+        const submitButton = contactForm.querySelector(".contact-submit");
+        const originalButtonHTML = submitButton.innerHTML;
+
+        contactForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+
+          if (!contactForm.reportValidity()) return;
+
+          const formData = new FormData(contactForm);
+
+          const payload = {
+            name: formData.get("name").trim(),
+            email: formData.get("email").trim(),
+            subject: formData.get("subject"),
+            message: formData.get("message").trim(),
+            website: formData.get("website"),
+          };
+
+          submitButton.disabled = true;
+          submitButton.textContent = "Sending...";
+          status.dataset.state = "";
+          status.textContent = "Sending your message...";
+
+          try {
+            const response = await fetch("/api/contact", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(payload),
+            });
+
+            const result = await response.json();
+
+            if (!response.ok) {
+              throw new Error(result.error || "Unable to send your message.");
+            }
+
+            status.dataset.state = "success";
+            status.textContent =
+              "Your message has been sent successfully. Thank you for contacting Cenlume!";
+
+            contactForm.reset();
+          } catch (error) {
+            console.error("Contact form error:", error);
+
+            status.dataset.state = "error";
+            status.textContent =
+              "We couldn't send your message. Please try again or email cenlume.support@gmail.com.";
+          } finally {
+            submitButton.disabled = false;
+            submitButton.innerHTML = originalButtonHTML;
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
